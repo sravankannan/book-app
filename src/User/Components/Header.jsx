@@ -8,7 +8,7 @@ import { FaPowerOff } from "react-icons/fa";
 import { FaGear } from "react-icons/fa6";
 import { FaBars } from "react-icons/fa6";
 import axiosInstance from '../../api/axiosInstance';
-import { toast, ToastContainer } from 'react-toastify';
+import {  ToastContainer } from 'react-toastify';
 import { routeGuardContext } from '../../ContextAPI/RouteGuard';
 
 function Header() {
@@ -45,6 +45,7 @@ const logOut =()=>{
     }
 
   },[token])
+  
 
   return (
     <div>
@@ -80,7 +81,7 @@ const logOut =()=>{
                 {/* Profile Link */}
                 <Link to={`/profile/${userId}`} className='flex items-center text-grey-600 text-sm px-3 py-2'><FaGear className='me-1'/>Profile</Link>
                 {/* LogOut btn */}
-                <button onClick={handleLogout} className='flex items-center text-grey-600 text-sm px-3 py-2'>
+                <button onClick={logOut } className='flex items-center text-grey-600 text-sm px-3 py-2'>
                   <FaPowerOff  className='me-1'/> LogOut </button>
                 </div>}
                </div> }
